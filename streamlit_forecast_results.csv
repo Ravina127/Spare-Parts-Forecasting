@@ -1,0 +1,11 @@
+part,Best Model,Forecast Next Week
+ENGINE OIL,Naive,56.0
+AIR FILTER,Moving average,32.5
+3M OIL,Croston,24.0
+DISC OIL,Exp smoothing,21.2
+BRAKE SHOE,XGBoost,27.9
+OIL FILTER,Croston,13.9
+DISC PAD,Naive,2.0
+WHEEL RUBBER,Random forest,2.8
+SPARK PLUG,Exp smoothing,5.6
+CHAIN SPROCKET,Moving average,7.0
